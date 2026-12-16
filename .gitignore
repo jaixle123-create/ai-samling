@@ -4,3 +4,5 @@
 *.key
 *.pem
 .claude/settings.local.json
+.obsidian/workspace*.json
+.trash/
