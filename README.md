@@ -10,6 +10,7 @@ before working with me, so they all start with the same context.
 | [CONTEXT.md](CONTEXT.md) | Who I am, my goals, how I like to work |
 | [PROJECTS.md](PROJECTS.md) | What I'm working on right now |
 | [DECISIONS.md](DECISIONS.md) | Decisions already made, so no assistant re-argues them |
+| [skills/](skills/README.md) | Writing, content and research skills from top GitHub repos |
 | [notes/](notes/) | Longer reference notes, one topic per file |
 | [AGENTS.md](AGENTS.md) | Instructions for any AI reading this repo |
 
